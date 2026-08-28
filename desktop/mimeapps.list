@@ -1,0 +1,6 @@
+[Default Applications]
+text/markdown=code.desktop
+x-scheme-handler/antigravity=antigravity.desktop
+
+[Added Associations]
+text/markdown=code.desktop;
